@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**aqsa9643/aqsa9643** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aqsa Bagwan! 👋
 
-Here are some ideas to get you started:
+### MCA Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm currently learning programming and
+developing my software engineering skills.
+
+### 🚀 Currently Learning
+- Python Programming
+- SQL & MySQL
+- HTML & CSS
+- Software Development
+
+### 🎯 My Goals
+- Become a Software Engineer
+- Build real-world applications
+- Improve problem-solving skills
+- Learn new technologies
+
+### 🛠️ Technologies
+- Python (Learning)
+- SQL (Learning)
+- HTML & CSS (Learning)
+- Git & GitHub (Learning)
+
+### 📌 My Journey
+Learning, Practicing and Building Every Day!
+
+Thanks for visiting my profile! 😊
